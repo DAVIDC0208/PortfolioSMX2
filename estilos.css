@@ -1,0 +1,43 @@
+body {
+  background-color: black;
+  color: #6b72b0;
+  font-family: "Lexend Deca", sans-serif;
+}
+header {
+  display: flex; /*flex*/
+  justify-content: center; /*todo centrado*/
+}
+.container {
+  border: 1px solid white;
+  width: 1440px; /*ancho de cada bloque*/
+  padding-left: 168px;
+  padding-right: 168px;
+}
+.flex {
+  display: flex;
+}
+.between {
+  justify-content: space-between; /*distribuye los elementos*/
+}
+.items-center {
+  align-items: center; /*alinear elementos al cento*/
+}
+.menu {
+  display: flex;
+  gap: 30px; /*espacio entre elmentos*/
+}
+.menu li {
+  list-style: none; /*quitar los puntos de los li*/
+}
+.menu a {
+  text-decoration: none;
+  color: #6b72b0; /*color enlaces*/
+}
+#hello{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+}
+div{
+    box-sizing: border-box;
+}
